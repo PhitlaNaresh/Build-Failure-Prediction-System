@@ -54,10 +54,12 @@ failure_last_5	Failures in last 5 builds
 📁 Project Structure
 
 jenkins_build_failure_prediction/
+
 │
 ├── data/
 │   └── jenkins_builds.csv         # Generated dataset
 │
+
 ├── src/
     ├── dataset_generator.py  
 │   ├── train.py                   # Model training & calibration
@@ -65,12 +67,14 @@ jenkins_build_failure_prediction/
 │   ├── predict.py                 # Prediction logic
 │   └── risk_engine.py             # Rule-based risk adjustment
 │
+
 ├── models/
 │   └── build_failure_model.pkl    # Trained calibrated model
 │
 ├── app.py                         # Streamlit web application
 ├── requirements.txt
 └── README.md
+
 
 ⚙️ Installation Guide
 
