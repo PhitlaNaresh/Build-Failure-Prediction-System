@@ -2,6 +2,7 @@
 Calibrated Machine Learning + Rule-Aware Risk Analysis
 
 📌 Project Overview
+
 This project predicts Jenkins CI build failures using a calibrated Random Forest classifier and a rule-aware risk adjustment engine. It helps DevOps teams assess build risk before execution and take informed decisions.
 
 The system combines:
@@ -21,17 +22,24 @@ Support CI/CD decision-making
 
 🧠 System Architecture
 
+
 Jenkins Build Data
         ↓
+        
 Feature Engineering
+
         ↓
 Random Forest Classifier
+
         ↓
 Probability Calibration (Isotonic)
+
         ↓
 Rule-Aware Risk Adjustment
+
         ↓
 Streamlit Dashboard
+
 
 📊 Features Used
 
