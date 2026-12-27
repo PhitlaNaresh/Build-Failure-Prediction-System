@@ -62,17 +62,26 @@ jenkins_build_failure_prediction/
 
 ├── src/
     ├── dataset_generator.py  
-│   ├── train.py                   # Model training & calibration
-│   ├── preprocess.py              # Data loading & preprocessing
-│   ├── predict.py                 # Prediction logic
-│   └── risk_engine.py             # Rule-based risk adjustment
+    
+│   ├── train.py  
+# Model training & calibration
+│   ├── preprocess.py  
+# Data loading & preprocessing
+│   ├── predict.py  
+# Prediction logic
+│   └── risk_engine.py 
+# Rule-based risk adjustment
 │
 
 ├── models/
-│   └── build_failure_model.pkl    # Trained calibrated model
+
+│   └── build_failure_model.pkl 
+# Trained calibrated model
 │
-├── app.py                         # Streamlit web application
+├── app.py       
+# Streamlit web application
 ├── requirements.txt
+
 └── README.md
 
 
@@ -120,11 +129,17 @@ streamlit run app.py
 The Streamlit dashboard displays:
 
 📊 ML Failure Risk
+
 🧪 Build Quality Score
+
 ⚠️ Adjusted Risk
+
 📈 Risk Comparison Chart
+
 🚦 Decision Recommendation
+
 Risk Levels
+
 🟢 Low Risk → Safe to proceed
 🟠 Medium Risk → Proceed with caution
 🔴 High Risk → Block or review build
@@ -135,17 +150,20 @@ Score: ~0.70
 Well-suited for noisy CI/CD data
 
 🔬 Key Contributions
+
 Probability calibration for trustworthy predictions
 Integration of ML and domain rules
 Interpretable risk scoring
 Lightweight and extensible design
 
 🧪 Dataset Description
+
 Synthetic Jenkins build data
 Simulates realistic CI behavior
 Includes temporal and historical signals
 
 🛠️ Technologies Used
+
 Python
 Pandas, NumPy
 Scikit-learn
