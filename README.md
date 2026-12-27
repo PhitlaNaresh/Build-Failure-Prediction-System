@@ -12,6 +12,7 @@ Probability Calibration (Isotonic)
 Historical build behavior
 Rule-based risk scoring
 Interactive Streamlit dashboard
+
 🎯 Objectives
 
 Predict probability of build failure
@@ -62,24 +63,16 @@ jenkins_build_failure_prediction/
 
 ├── src/
     ├── dataset_generator.py  
-    
-│   ├── train.py  
-# Model training & calibration
-│   ├── preprocess.py  
-# Data loading & preprocessing
-│   ├── predict.py  
-# Prediction logic
-│   └── risk_engine.py 
-# Rule-based risk adjustment
+│   ├── train.py    # Model training & calibration
+│   ├── preprocess.py  # Data loading & preprocessing
+│   ├── predict.py  # Prediction logic
+│   └── risk_engine.py # Rule-based risk adjustment
 │
-
 ├── models/
 
-│   └── build_failure_model.pkl 
-# Trained calibrated model
+│   └── build_failure_model.pkl # Trained calibrated model
 │
-├── app.py       
-# Streamlit web application
+├── app.py       # Streamlit web application
 ├── requirements.txt
 
 └── README.md
@@ -141,9 +134,13 @@ The Streamlit dashboard displays:
 Risk Levels
 
 🟢 Low Risk → Safe to proceed
+
 🟠 Medium Risk → Proceed with caution
+
 🔴 High Risk → Block or review build
+
 📈 Model Performance
+
 Model: Random Forest (Calibrated)
 Metric: ROC-AUC
 Score: ~0.70
